@@ -134,6 +134,7 @@ function sel(el, n){
 }
 function submitVote(){
   const name = document.getElementById('nameInput').value.trim();
+  fetch('https://script.google.com/macros/s/AKfycbzx_bK2F9SsaMoy852DGNhIb9s0II5FeyIfngi5heqoF-4un50oL4L5rLkIeX53wIeVhw/exec',{method:'POST',mode:'no-cors',body:JSON.stringify({nome:name,fragrancia:names[chosen-1]})});
   document.getElementById('voting').style.display='none';
   const ty = document.getElementById('thankyou');
   ty.style.display='block';
