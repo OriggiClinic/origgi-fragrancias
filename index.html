@@ -20,10 +20,11 @@ html,body{background:#0e0e0c;font-family:'Lato',sans-serif;min-height:100vh}
 .hero-title{font-family:'Cormorant Upright',serif;font-weight:300;font-size:24px;line-height:1.5;color:#e8dfc8;letter-spacing:0.05em;text-transform:uppercase;animation:fadeUp 1s 0.6s ease forwards;opacity:0}
 .hero-title .cursive{font-family:'Cormorant',serif;font-style:italic;font-weight:300;text-transform:none;color:#e8dfc8;font-size:27px;letter-spacing:0.02em}
 .hero-title .gold{color:#c9a84c;font-style:normal;font-family:'Cormorant Upright',serif;font-weight:300}
-.name-wrap{padding:0 1.5rem;margin-bottom:0.5rem}
-.name-input{width:100%;background:transparent;border:none;border-bottom:0.5px solid #3a3830;color:#e8dfc8;font-family:'Lato',sans-serif;font-weight:300;font-size:13px;letter-spacing:0.08em;padding:0.7rem 0;outline:none;transition:border-color 0.3s;text-align:center}
-.name-input::placeholder{color:#4a4840;letter-spacing:0.12em;font-size:11px;text-transform:uppercase}
-.name-input:focus{border-bottom-color:#8a7340}
+.name-wrap{padding:0 1.5rem;margin-bottom:0.5rem;text-align:center}
+.name-label{display:block;font-family:'Lato',sans-serif;font-weight:400;font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#c9a84c;margin-bottom:0.8rem}
+.name-input{width:100%;background:rgba(232,223,200,0.06);border:1px solid #8a7340;border-radius:0;color:#e8dfc8;font-family:'Lato',sans-serif;font-weight:300;font-size:16px;letter-spacing:0.08em;padding:0.9rem 1rem;outline:none;transition:border-color 0.3s;text-align:center}
+.name-input::placeholder{color:#9a9080;letter-spacing:0.12em;font-size:12px;text-transform:uppercase}
+.name-input:focus{border-color:#c9a84c}
 .frag-section{padding:3rem 1.5rem 1rem}
 .section-eyebrow{font-family:'Lato',sans-serif;font-size:9px;letter-spacing:0.28em;text-transform:uppercase;color:#8a7340;text-align:center;margin-bottom:2rem}
 .frag-card{border:0.5px solid #c9b99a;padding:1.4rem;margin-bottom:1rem;cursor:pointer;transition:all 0.35s ease;position:relative;background:#e8dfc8;min-height:72px;display:flex;align-items:center}
@@ -68,6 +69,7 @@ html,body{background:#0e0e0c;font-family:'Lato',sans-serif;min-height:100vh}
   </div>
   <div id="voting">
     <div class="name-wrap">
+      <label class="name-label" for="nameInput">Para registrar seu voto, digite seu nome</label>
       <input class="name-input" id="nameInput" type="text" placeholder="Seu nome" autocomplete="off">
     </div>
     <div class="frag-section">
@@ -114,7 +116,7 @@ html,body{background:#0e0e0c;font-family:'Lato',sans-serif;min-height:100vh}
     <div class="ty-title">Obrigada pela<br><em>sua escolha.</em></div>
     <div class="ty-name" id="tyName"></div>
     <div class="ty-chosen" id="chosenName"></div>
-    <p class="ty-text">Em breve você receberá seu convite para a inauguração da Origgi.</p>
+    <p class="ty-text">Seu voto foi registrado.<br>Sua opinião é muito importante para nós.</p>
     <div class="gold-line" style="margin-top:2.5rem"></div>
   </div>
 </div>
